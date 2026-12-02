@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/movies_DKF/static/css/main.049cb6b9.css",
-    "main.js": "/movies_DKF/static/js/main.a477df64.js",
+    "main.css": "/movies_DKF/static/css/main.3ebcd6e9.css",
+    "main.js": "/movies_DKF/static/js/main.2d1823eb.js",
     "static/media/Norymberga.jpg": "/movies_DKF/static/media/Norymberga.3e72f15a0b69e9fbc3c3.jpg",
     "static/media/naDobrej.jpg": "/movies_DKF/static/media/naDobrej.38b2e1864001cf8c1a56.jpg",
     "static/media/Wielki.jpg": "/movies_DKF/static/media/Wielki.1bdaee772c06585767a7.jpg",
@@ -50,11 +50,11 @@
     "static/media/Naza.jpg": "/movies_DKF/static/media/Naza.4457ff8a144ffaa5a88c.jpg",
     "static/media/logo_YT.png": "/movies_DKF/static/media/logo_YT.2226b41de6fde9ce156d.png",
     "index.html": "/movies_DKF/index.html",
-    "main.049cb6b9.css.map": "/movies_DKF/static/css/main.049cb6b9.css.map",
-    "main.a477df64.js.map": "/movies_DKF/static/js/main.a477df64.js.map"
+    "main.3ebcd6e9.css.map": "/movies_DKF/static/css/main.3ebcd6e9.css.map",
+    "main.2d1823eb.js.map": "/movies_DKF/static/js/main.2d1823eb.js.map"
   },
   "entrypoints": [
-    "static/css/main.049cb6b9.css",
-    "static/js/main.a477df64.js"
+    "static/css/main.3ebcd6e9.css",
+    "static/js/main.2d1823eb.js"
   ]
 }
